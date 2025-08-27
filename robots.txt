@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mercesX.github.io/sitemap.xml

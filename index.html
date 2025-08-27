@@ -1,0 +1,313 @@
+s<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Merces — Trade. Build. Grow.</title>
+  <meta name="description" content="Merces helps young traders and small businesses with tools, education, and services to trade smarter and grow faster." />
+  <link rel="canonical" href="https://your-domain-here/" />
+
+  <!-- Simple inline favicon (the letter M) -->
+  <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23000"/><text x="50" y="68" font-size="64" text-anchor="middle" fill="white" font-family="Arial, Helvetica, sans-serif">M</text></svg>' />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Merces — Trade. Build. Grow." />
+  <meta property="og:description" content="Trading-focused brand offering services, tools, and learning." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://your-domain-here" />
+  <meta property="og:image" content="https://your-domain-here/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <style>
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 50% -10%, rgba(96,165,250,.25), transparent 70%), var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  font-size: 16px;          /* smaller readable text */
+  max-width: var(--maxw);   /* max width of entire page */
+  margin: 0 auto;           /* centers page content */
+  padding: 0 20px;          /* small horizontal padding */
+}
+
+.container {
+  width: 100%;
+  max-width: var(--maxw);  /* makes container consistent */
+  margin: 0 auto;           /* center horizontally */
+  padding: 0 10px;          /* inner padding */
+}
+
+h1, h2, h3, p, li {
+  line-height: 1.5;         /* better spacing */
+  font-size: 16px;          /* consistent readable size */
+}
+
+    :root{
+      --bg:#0b0f1a;       /* deep blue-black */
+      --card:#111827;    /* slate */
+      --text:#e5e7eb;    /* light gray */
+      --muted:#9ca3af;   /* muted gray */
+      --brand:#60a5fa;   /* soft blue */
+      --accent:#34d399;  /* green */
+      --danger:#ef4444;  /* red */
+      --maxw:1100px;
+      --radius:16px;
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0}
+    body{
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 50% -10%, rgba(96,165,250,.25), transparent 70%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a{color:inherit}
+    .container{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+
+    /* Header */
+    header{position:sticky; top:0; z-index:50; backdrop-filter:saturate(1.5) blur(8px); background:rgba(11,15,26,.6); border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex; align-items:center; justify-content:space-between; height:64px}
+    .brand{display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.5px}
+    .brand-badge{width:32px; height:32px; border-radius:10px; background:linear-gradient(135deg, var(--brand), var(--accent)); display:grid; place-items:center; color:#0b0f1a; font-weight:900}
+    nav ul{display:flex; gap:20px; list-style:none; padding:0; margin:0}
+    nav a{opacity:.9; text-decoration:none}
+    nav a:hover{opacity:1}
+    .menu-btn{display:none}
+
+    /* Hero */
+    .hero{padding:80px 0 40px}
+    .hero-grid{display:grid; grid-template-columns: 1.1fr .9fr; gap:40px; align-items:center}
+    .eyebrow{display:inline-block; padding:6px 10px; border-radius:999px; background:rgba(96,165,250,.15); color:var(--brand); font-weight:600; font-size:14px; letter-spacing:.3px}
+    h1{font-size:44px; line-height:1.15; margin:14px 0 14px}
+    .lead{font-size:18px; color:var(--muted)}
+    .cta{display:flex; gap:14px; margin-top:24px}
+    .btn{display:inline-flex; gap:10px; align-items:center; border:1px solid rgba(255,255,255,.10); padding:12px 18px; border-radius:12px; text-decoration:none; font-weight:600; box-shadow:var(--shadow)}
+    .btn.primary{background:linear-gradient(135deg, var(--brand), var(--accent)); color:#0b0f1a; border-color:transparent}
+    .btn.ghost{background:rgba(255,255,255,.03)}
+
+    .screen{background:linear-gradient(180deg, #0f172a, #0b1020); border:1px solid rgba(255,255,255,.06); border-radius:18px; padding:18px; box-shadow:var(--shadow)}
+    .screen .bar{display:flex; gap:8px; margin-bottom:12px}
+    .dot{width:10px; height:10px; border-radius:50%; background:rgba(255,255,255,.15)}
+    .code{background:#0a0f1c; border:1px solid rgba(255,255,255,.06); border-radius:14px; padding:18px; overflow:auto; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size:13px; color:#d1d5db; max-height:320px}
+
+    /* Sections */
+    section{padding:56px 0}
+    h2{font-size:28px; margin:0 0 8px}
+    .sub{color:var(--muted); margin:0 0 18px}
+    .cards{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px}
+    .card{background:var(--card); border:1px solid rgba(255,255,255,.06); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .card h3{margin:0 0 6px}
+
+    /* About */
+    .about{display:grid; grid-template-columns: 1fr 1fr; gap:24px}
+    .stat{display:flex; gap:12px; align-items:center; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.06); border-radius:12px; padding:12px}
+
+    /* Contact */
+    form{display:grid; gap:12px}
+    label{font-size:14px; color:var(--muted)}
+    input, textarea{width:100%; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.02); color:var(--text)}
+    textarea{min-height:120px}
+    .form-row{display:grid; grid-template-columns: 1fr 1fr; gap:12px}
+    .note{font-size:12px; color:var(--muted)}
+    .error{color:var(--danger); font-size:13px; display:none}
+
+    /* Footer */
+    footer{padding:24px 0; color:var(--muted); border-top:1px solid rgba(255,255,255,.06)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns: 1fr;}
+      .cards{grid-template-columns: 1fr;}
+      .about{grid-template-columns: 1fr;}
+      .form-row{grid-template-columns: 1fr}
+      nav ul{display:none}
+      .menu-btn{display:inline-flex; align-items:center; gap:8px; border:1px solid rgba(255,255,255,.10); padding:8px 12px; border-radius:10px; background:rgba(255,255,255,.04)}
+      nav.open ul{display:flex; position:absolute; top:64px; left:0; right:0; background:rgba(11,15,26,.98); padding:16px; flex-direction:column; gap:12px; border-bottom:1px solid rgba(255,255,255,.06)}
+    }
+  </style>
+
+  <!-- Structured data (update URLs and socials after publishing) -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"Merces",
+    "url":"https://your-domain-here/",
+    "logo":"https://your-domain-here/logo.png",
+    "sameAs":[
+      "https://www.facebook.com/your-handle",
+      "https://www.instagram.com/your-handle",
+      "https://x.com/your-handle"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Merces home">
+        <span class="brand-badge">M</span>
+        <span>Merces</span>
+      </a>
+      <nav id="nav">
+        <button class="menu-btn" aria-label="Toggle menu" onclick="document.getElementById('nav').classList.toggle('open')">☰ Menu</button>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+ <pre class="code"><code><h1><h1 style="color:DodgerBlue;">Prakrit Karki</h1> </h1></code></pre>
+
+  <!-- Hero -->
+  <main id="top" class="container hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">LEADER • GIGENZO</span>
+        <h1>Grow with <strong>Merces</strong> — simple tools, clean insights, real results.</h1>
+        <p class="lead">We help you start and scale with trading education, lightweight tools, and done-for-you web presence — all designed for speed and clarity.</p>
+        <div class="cta">
+          <a href="#services" class="btn primary">See Services</a>
+          <a href="#contact" class="btn ghost">Get a Free Quote</a>
+        </div>
+      </div>
+<div class="screen" aria-hidden="true">
+  <img src=""C:\Users\gigen\Downloads\web-design-best-practices.jpg" 
+       alt="Trading screenshot"
+       style="width:100%; border-radius:18px; box-shadow:0 10px 30px rgba(0,0,0,.35);" />
+</div>
+<div>
+        <pre class="code"><code><h1>Bitcoin's Blockchain Technology<h1><p style="font-family:'Courier New'"> Bitcoin as a form of digital currency isn't hard to understand.
+ For example, if you own a bitcoin, you can use your cryptocurrency wallet
+ to send smaller portions of that bitcoin as payment for goods or services. By contrast,
+ the way Bitcoin actually works is very complex.</p></code></pre>
+</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2>Services</h2>
+      <p class="sub">Start small. Ship fast. Improve weekly.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>Trading Starter</h3>
+          <p>Structured basics, risk rules, and simple strategies you can practice on demo first.</p>
+          <ul>
+            <li>Risk management checklist</li>
+            <li>Backtest template</li>
+            <li>Weekly Q&A notes</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Website Launch</h3>
+          <p>Clean one-page site (like this), mobile-first, ready for Google indexing.</p>
+          <ul>
+            <li>SEO titles &amp; meta</li>
+            <li>Fast hosting setup</li>
+            <li>Analytics ready</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Automation Lite</h3>
+          <p>Connect forms to email, simple sheets dashboard, and alert setup.</p>
+          <ul>
+            <li>Contact form to email</li>
+            <li>Leads spreadsheet</li>
+            <li>Basic KPI tracker</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container about">
+      <div>
+        <h2>About Merces</h2>
+        <p class="sub">Started by a student-entrepreneur who believes execution beats perfection.</p>
+        <p>We keep things practical:simple pages, honest education, and small wins that compound. If you are just starting out, we meet you where you are and build together.</p>
+        <div class="stat"><strong>100%</strong> student-built initiative — learning by building.</div>
+      </div>
+        <div class="card">
+  <form action="https://formspree.io/f/xdkloeqn" method="POST">
+    <div class="form-row">
+      <div>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required />
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+      </div>
+     <div>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="What can we help you build?" required></textarea>
+    </div>
+
+    <button type="submit" class="btn primary">Send Message</button>
+    <p class="note">By submitting, you agree that this is an inquiry only and not financial advice.</p>
+  </form>
+</div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Merces. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    // Dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scroll for same-page anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if(id.length > 1){
+          e.preventDefault();
+          document.querySelector(id)?.scrollIntoView({behavior:'smooth'});
+        }
+      });
+    });
+
+    // Basic form validation and submission
+    const form = document.getElementById('contactForm');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form));
+      const valid = data.name?.trim() && data.message?.trim() && /.+@.+\..+/.test(data.email||'');
+      const errorEl = document.getElementById('formError');
+      if(!valid){ errorEl.style.display = 'block'; return; } else { errorEl.style.display = 'none'; }
+
+      /*
+        OPTION A (quick): send via mailto (opens user's email app)
+        window.location.href = `mailto:you@yourdomain.com?subject=New%20Merces%20lead%20from%20${encodeURIComponent(data.name)}&body=${encodeURIComponent(data.message + '\n\nEmail: ' + data.email)}`;
+
+        OPTION B (recommended): use Formspree or Netlify Forms
+        - Formspree: create a form endpoint and replace ENDPOINT below, then uncomment fetch()
+      */
+
+      // Example Formspree submission (replace with your endpoint)
+      const ENDPOINT = ""; // e.g. https://formspree.io/f/abcdwxyz
+      if(ENDPOINT){
+        try{
+          const res = await fetch(ENDPOINT, { method:'POST', headers:{'Accept':'application/json'}, body: new FormData(form)});
+          if(res.ok){ alert('Thanks! We will reply soon.'); form.reset(); }
+          else { alert('Could not send. Please try again later.'); }
+        }catch(err){ alert('Network error. Try again.'); }
+      }else{
+        alert('Form configured! Add your email method (mailto or Formspree) inside index.html');
+      }
+    });
+  </script>
+</body>
+</html>
